@@ -1,0 +1,80 @@
+/* import google fonts - inter */
+@import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    height: 100vh;
+    background: linear-gradient(#ffba42, #ff4806);
+}
+
+.container {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-card {
+    background: #fff;
+    width: 320px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.login-card .login-header {
+    margin-bottom: 20px;
+}
+
+.login-card .login-body input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 20px;
+    border: 1px solid #ccc;
+}
+
+.login-card .login-body input:focus {
+    border: 1px solid #eb010b;
+}
+
+.login-card .login-footer button {
+    width: 50%;
+    padding: 10px;
+    background: #eb010b;
+    color: #fff;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.login-card .login-footer button:hover {
+    background: #ff4806;
+}
+
+.login-card .login-footer p {
+    margin-top: 10px;
+    font-size: 0.7rem;
+}
+
+.login-card .login-body .register {
+    margin-top: 10px;
+    font-size: 0.7rem;
+}
+
+.login-card .login-body .register a {
+    color: #eb010b;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login-card .login-body .register a:hover {
+    text-decoration: underline;
+}

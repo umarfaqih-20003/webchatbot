@@ -1,0 +1,356 @@
+/* import google fonts - inter */
+@import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Inter', sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: linear-gradient(#ffba42, #ff4806);
+    overflow: hidden;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    width: 100%;
+    position: relative;
+}
+
+.dashboard-header {
+    display: flex;
+    align-items: center;
+    background: #cf0107;
+    padding: 15px 22px;
+    justify-content: space-between;
+}
+
+.dashboard-header .header-info {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.header-info .logo-image {
+    height: 35px;
+    width: 35px;
+    padding: 3px;
+    background: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.header-info .logo-image img {
+    height: auto;
+    width: 70%;
+}
+
+.header-info .logo-text {
+    color: #fff;
+    font-size: 1.31rem;
+    font-weight: 600;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-actions .back-btn {
+    color: #fff;
+    text-decoration: none;
+    font-size: 0.9rem;
+    padding: 8px 12px;
+    background: rgba(255, 255, 255, 0.2);
+    border-radius: 20px;
+    transition: 0.2s ease;
+}
+
+.header-actions .back-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+}
+
+.profile-container {
+    position: relative;
+    margin-left: 10px;
+}
+
+.profile-btn {
+    background: none;
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    transition: 0.2s ease;
+}
+
+.profile-btn .material-symbols-rounded {
+    font-size: 35px;
+}
+
+.profile-btn:hover {
+    opacity: 0.8;
+}
+
+.profile-overlay {
+    position: absolute;
+    top: calc(100% + 15px);
+    right: 0;
+    background: #fff;
+    width: 220px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, 0.2);
+    padding: 20px;
+    display: none;
+    flex-direction: column;
+    z-index: 1000;
+    animation: fadeIn 0.2s ease;
+}
+
+.profile-overlay.show {
+    display: flex;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.profile-info {
+    border-bottom: 1px solid #eee;
+    padding-bottom: 12px;
+    margin-bottom: 12px;
+}
+
+.profile-info p {
+    margin: 0;
+    color: #333;
+    font-size: 0.95rem;
+}
+
+.profile-info .user-name {
+    font-weight: 600;
+    font-size: 1.1rem;
+    margin-bottom: 2px;
+}
+
+.profile-info .user-email {
+    font-size: 0.85rem;
+    color: #666;
+    word-break: break-all;
+}
+
+.profile-info .user-role {
+    font-size: 0.8rem;
+    color: #cf0107;
+    margin-top: 6px;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+.logout-btn-overlay {
+    width: 100%;
+    background: #cf0107;
+    color: #fff;
+    border: none;
+    padding: 10px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 0.95rem;
+    transition: 0.2s ease;
+}
+
+.logout-btn-overlay:hover {
+    background: #b00106;
+}
+
+.table-container {
+    margin-bottom: 30px;
+}
+
+select {
+    padding: 5px 10px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.dashboard-body {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+}
+
+.sidebar {
+    width: 250px;
+    background: #fff;
+    padding: 20px 0;
+    box-shadow: 2px 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.nav-tabs {
+    list-style: none;
+}
+
+.nav-item {
+    padding: 15px 22px;
+    cursor: pointer;
+    border-bottom: 1px solid #eee;
+    transition: 0.2s ease;
+}
+
+.nav-item:hover {
+    background: #ffba425c;
+}
+
+.nav-item.active {
+    background: #cf0107;
+    color: #fff;
+}
+
+.main-content {
+    flex: 1;
+    padding: 25px;
+    overflow-y: auto;
+    background: #f9f9f9;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.tab-content h3 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.add-btn {
+    background: #cf0107;
+    color: #fff;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 20px;
+    cursor: pointer;
+    margin-bottom: 20px;
+    transition: 0.2s ease;
+}
+
+.add-btn:hover {
+    background: #b00106;
+}
+
+.add-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.add-form input,
+.add-form select,
+.add-form textarea {
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 0.9rem;
+}
+
+.add-form textarea {
+    resize: vertical;
+    min-height: 60px;
+}
+
+.data-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.data-table th,
+.data-table td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+.data-table th {
+    background: #cf0107;
+    color: #fff;
+    font-weight: 600;
+}
+
+.data-table tr:hover {
+    background: #f5f5f5;
+}
+
+.edit-btn {
+    background: #ffba42;
+    color: #333;
+    border: none;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-right: 5px;
+    transition: 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    vertical-align: middle;
+}
+
+.edit-btn:hover {
+    background: #ffb830;
+    transform: translateY(-2px);
+}
+
+.delete-btn {
+    background: #ff4806;
+    color: #fff;
+    border: none;
+    padding: 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    vertical-align: middle;
+}
+
+.delete-btn:hover {
+    background: #e03e05;
+    transform: translateY(-2px);
+}
+
+.edit-btn .material-symbols-rounded,
+.delete-btn .material-symbols-rounded {
+    font-size: 20px;
+}
