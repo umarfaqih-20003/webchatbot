@@ -371,18 +371,13 @@ body {
 
 .chat-form .chat-controls #send-message {
     color: #fff;
-    display: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
     background: #cf0107;
 }
 
-.chat-form .message-input:valid~.chat-controls #send-message {
-    display: block;
-}
-
 .chat-form .chat-controls #send-message:hover {
-    background: #cf0108ac;
-}
-
-.chat-form .chat-controls button:hover {
-    background: #ffba425c;
+    background: #b00106;
+    transform: scale(1.05);
 }

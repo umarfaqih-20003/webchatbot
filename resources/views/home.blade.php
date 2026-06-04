@@ -67,22 +67,16 @@
         </div>
 
         <!-- Chatbot Footer -->
-            <div class="chatbot-footer">
-            <div id="emoji-picker-container" style="display: none; position: absolute; bottom: 85px; right: 22px; z-index: 1000; box-shadow: 0 5px 15px rgba(0,0,0,0.2); border-radius: 8px; overflow: hidden;">
-                <emoji-picker></emoji-picker>
-            </div>
+        <div class="chatbot-footer">
             <form action="#" class="chat-form">
                 <textarea placeholder="Ketik pesan..." class="message-input" required></textarea>
                 <div class="chat-controls">
-                    <button type="button" id="emoji-btn" class="material-symbols-rounded">sentiment_satisfied</button>
                     <button type="submit" id="send-message" class="material-symbols-rounded">arrow_upward</button>
                 </div>
             </form>
-            </div>
         </div>
     </div>
 
-    <script type="module" src="https://cdn.jsdelivr.net/npm/emoji-picker-element@1/index.js"></script>
     <script src="{{ asset('js/chatbot.js') }}"></script>
     <script>
         document.getElementById('profileBtn').addEventListener('click', function(e) {
@@ -93,15 +87,9 @@
         document.addEventListener('click', function(e) {
             const overlay = document.getElementById('profileOverlay');
             const btn = document.getElementById('profileBtn');
-            const emojiContainer = document.getElementById('emoji-picker-container');
-            const emojiBtn = document.getElementById('emoji-btn');
 
             if (btn && !btn.contains(e.target) && overlay && !overlay.contains(e.target)) {
                 overlay.classList.remove('show');
-            }
-
-            if (emojiBtn && !emojiBtn.contains(e.target) && emojiContainer && !emojiContainer.contains(e.target)) {
-                emojiContainer.style.display = 'none';
             }
         });
 

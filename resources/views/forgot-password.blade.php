@@ -32,9 +32,7 @@
                         <input type="password" name="password_confirmation" placeholder="Confirm New Password" required>
                     </div>
                     <div class="login-footer">
-                        <div class="submit">
-                            <button type="submit" class="submit">Submit</button>
-                        </div>
+                        <button type="submit" class="btn-submit">Submit</button>
                     </div>
                 </form>
                 <div class="register">

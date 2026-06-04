@@ -2,30 +2,12 @@ document.addEventListener('DOMContentLoaded', () => {
     const chatBody = document.querySelector('.chatbot-body');
     const chatForm = document.querySelector('.chat-form');
     const messageInput = document.querySelector('.message-input');
-    const emojiBtn = document.getElementById('emoji-btn');
-    const emojiPickerContainer = document.getElementById('emoji-picker-container');
-    const emojiPicker = document.querySelector('emoji-picker');
 
     // Load chat history from localStorage
     if (window.userRole === 'guest') {
         localStorage.removeItem('chat_history');
     }
     loadChatHistory();
-
-    // Toggle emoji picker
-    emojiBtn.addEventListener('click', (e) => {
-        e.stopPropagation();
-        emojiPickerContainer.style.display = emojiPickerContainer.style.display === 'none' ? 'block' : 'none';
-    });
-
-    // Handle emoji selection
-    emojiPicker.addEventListener('emoji-click', event => {
-        const emoji = event.detail.unicode;
-        messageInput.value += emoji;
-        messageInput.focus();
-        // Optionally close picker after selection
-        // emojiPickerContainer.style.display = 'none';
-    });
 
     messageInput.addEventListener('keydown', (e) => {
         if (e.key === 'Enter' && !e.shiftKey) {
